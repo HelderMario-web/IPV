@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Salários e Recibos",
+  "description": "Sistema de folha de salários e geração de recibos com exportação em formato Excel compatível com as regras de IRPS e INSS de Moçambique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
